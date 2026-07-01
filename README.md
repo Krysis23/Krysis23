@@ -1,64 +1,146 @@
-Hi there, I'm Parth Borkute 👋
+# Hi there 👋, I'm Parth Borkute
 
-🎓 Data Science Undergraduate at Ramdeobaba University (CGPA: 9.23)
-🤖 Passionate about Machine Learning, Generative AI, and building real-world AI applications
-📊 Interested in Data Analytics, Automation, and AI-powered systems
+🎓 B.Tech in Data Science @ Ramdeobaba University (CGPA: 9.17)
 
-🚀 What I'm Currently Working On
-Building AI-powered applications using Python and Flask
-Exploring Retrieval-Augmented Generation (RAG) systems and LLM workflows
-Developing machine learning pipelines and automation tools
-Improving problem-solving and backend development skills
+I'm passionate about building production-ready AI applications that combine Machine Learning, Data Science, Large Language Models, and Backend Engineering to solve real-world problems.
 
-🛠️ Tools & Technologies
+I enjoy taking ideas from concept to deployment—designing data pipelines, training ML models, building REST APIs, integrating LLMs, and deploying scalable applications to the cloud.
 
-💻 Languages
+---
 
-Python • SQL • 
+# 🚀 What I'm Currently Working On
 
-🤖 AI / Machine Learning
+- 🤖 Building production-ready AI applications using Python & FastAPI
+- 🧠 Learning Deep Learning, Transformers, and MLOps
+- ☁️ Exploring AWS, SageMaker, and modern AI deployment workflows
+- 📈 Solving Data Science and Machine Learning problems
+- ⚡ Continuously improving system design and backend engineering skills
 
-Scikit-learn • RAG • Prompt Engineering • LLM Applications • Embeddings
+---
 
-📊 Data Science
+# 💻 Tech Stack
 
-Pandas • NumPy • Matplotlib • Seaborn • EDA • Data Preprocessing
+### Programming Languages
 
-🌐 Web Development
+Python • SQL
 
-Flask • Streamlit • HTML • CSS
+### Machine Learning
 
-📈 Data Visualization
+Scikit-learn • PyTorch • XGBoost
 
-Power BI • Tableau
+### AI & LLMs
 
-⚙️ Developer Tools
+RAG • Ollama • Gemini API • Claude API • Prompt Engineering
 
-Git • GitHub • VS Code • ChatGPT • Claude • Cursor • Ollama
+### Backend
 
-📌 Featured Projects
-🔹 Web-Based Machine Learning Training Platform
+FastAPI • Flask • REST APIs
 
-A Flask-based AutoML web app for dataset upload, preprocessing, model training, and evaluation using Scikit-learn pipelines.
+### Databases
 
-🔹 RAG-Based AI Teaching Assistant
+PostgreSQL • MySQL
 
-Built a Retrieval-Augmented Generation system with document chunking, embeddings, vector search, and contextual AI responses.
+### Cloud & DevOps
 
-🔹 VidSnapAI – AI-Powered Reel Generator
+Docker • AWS • Google Cloud Run • GitHub Actions
 
-Developed an AI automation pipeline converting text and images into narrated short-form videos using Python, Flask, FFmpeg, and AI APIs.
+### Developer Tools
 
-📫 How to Reach Me
+Git • GitHub • VS Code • Cursor • Google Colab
 
-📧 Email: parthborkute23@gmail.com
+---
 
-💼 LinkedIn: [www.linkedin.com/in/parth-borkute-735163406]
-💻 GitHub: [(https://github.com/Krysis23)]
-🧠 LeetCode: [Add Your LeetCode Link]
+# 🚀 Featured Projects
 
-⚡ Fun Facts
+## 🧠 AI-Powered CA Assistant
 
-🏀 State-level Basketball Player
-🏔️ High-altitude trekking enthusiast
-🚀 Love experimenting with AI tools and building automation workflows
+Production-ready AI assistant for financial document understanding using Gemini Vision and Retrieval-Augmented Generation (RAG).
+
+### Highlights
+
+- 📄 Financial document intelligence
+- 🔍 Multi-stage RAG pipeline
+- 🧠 HyDE + bge-m3 embeddings + Cross-Encoder reranking
+- ⚡ FastAPI backend
+- ☁️ Google Cloud Run deployment
+
+---
+
+## 📊 AI-Powered Data Analytics Platform
+
+An intelligent analytics platform that automatically cleans, analyzes, and visualizes datasets.
+
+### Highlights
+
+- 📈 9-step automated preprocessing pipeline
+- 💬 Natural language data querying
+- 📊 Interactive Plotly dashboards
+- 🐳 Docker + GitHub Actions CI/CD
+
+---
+
+## 🤖 MagicML — Automated Machine Learning Platform
+
+A web application that automates preprocessing, model training, hyperparameter tuning, and prediction.
+
+### Highlights
+
+- 🤖 Supports 6+ ML algorithms
+- ⚙️ Automated model selection
+- 📊 GridSearchCV + Scikit-learn Pipelines
+- 💾 Persistent prediction pipelines
+
+---
+
+## 🏏 IPL Data Analytics Pipeline
+
+End-to-end ETL and analytics pipeline built on IPL ball-by-ball datasets.
+
+### Highlights
+
+- 🗄️ PostgreSQL data warehouse
+- 📈 SQL analytics
+- 📊 Interactive dashboards
+- ⚡ ETL automation
+
+---
+
+# 🏆 Achievements
+
+🏀 Athlete of the Year (2025–26)
+
+🏀 Represented RTM Nagpur University in the Inter-University Basketball Tournament
+
+📺 Grew a technology YouTube channel to **60K+ subscribers** and **12M+ views**
+
+🚀 Built multiple end-to-end AI and Data Science applications
+
+---
+
+# 🌱 Beyond Coding
+
+Outside programming, you'll usually find me:
+
+🏀 Playing basketball
+
+🏔️ Trekking in the Himalayas
+
+📚 Learning the latest AI technologies
+
+🎥 Creating technology content
+
+I enjoy solving difficult problems, learning new technologies, and building products people actually use.
+
+---
+
+# 📫 Let's Connect
+
+📧 **Email:** parthborkute20@gmail.com
+
+💼 **LinkedIn:** https://www.linkedin.com/in/parth-borkute-735163406
+
+💻 **GitHub:** https://github.com/Krysis23
+
+🧠 **LeetCode:** https://leetcode.com/u/VrECp26GzS/
+
+🌐 **Portfolio:** Coming Soon...
