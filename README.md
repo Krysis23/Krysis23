@@ -62,7 +62,6 @@ Production-ready AI assistant for financial document understanding using Gemini 
 - 🔍 Multi-stage RAG pipeline
 - 🧠 HyDE + bge-m3 embeddings + Cross-Encoder reranking
 - ⚡ FastAPI backend
-- ☁️ Google Cloud Run deployment
 
 ---
 
