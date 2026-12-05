@@ -110,8 +110,6 @@ End-to-end ETL and analytics pipeline built on IPL ball-by-ball datasets.
 
 🏀 Represented RTM Nagpur University in the Inter-University Basketball Tournament
 
-📺 Grew a technology YouTube channel to **60K+ subscribers** and **12M+ views**
-
 🚀 Built multiple end-to-end AI and Data Science applications
 
 ---
